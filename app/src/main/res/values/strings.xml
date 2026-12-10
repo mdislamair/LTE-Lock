@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LTE Lock</string>
+    <string name="tile_label">LTE Lock</string>
+    <string name="service_desc">After boot and every 3 hours, opens the phone-info screen and picks \"LTE only\" for SIM 2, then closes it. Only that screen is touched. Nothing is stored or sent anywhere.</string>
+</resources>
